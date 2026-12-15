@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Galeri Aplikasi — LZA</title>
+<title>LZA - Jasa Pembuatan Aplikasi Web: RT, Masjid, Koperasi &amp; Pembukuan</title>
+<meta name="description" content="LZA membuat aplikasi web, IoT, dan otomasi: aplikasi warga RT, keuangan masjid (DKM), koperasi, serikat pekerja, dan pembukuan usaha. Konsultasi gratis via WhatsApp.">
+<link rel="canonical" href="https://lza-studio.github.io/galeri/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LZA - Jasa Pembuatan Aplikasi Web: RT, Masjid, Koperasi &amp; Pembukuan">
+<meta property="og:description" content="LZA membuat aplikasi web, IoT, dan otomasi: aplikasi warga RT, keuangan masjid (DKM), koperasi, serikat pekerja, dan pembukuan usaha. Konsultasi gratis via WhatsApp.">
+<meta property="og:url" content="https://lza-studio.github.io/galeri/">
+<!-- TEMPEL KODE VERIFIKASI GOOGLE SEARCH CONSOLE DI BAWAH BARIS INI -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -168,8 +175,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     <a href="#kontak" class="btn btn-g">Request Aplikasi</a>
   </div>
   <div class="stats">
-    <div class="stat"><strong id="nApp">0</strong><span>Aplikasi dibuat</span></div>
-    <div class="stat"><strong id="nLive">0</strong><span>Sudah live dipakai</span></div>
+    <div class="stat"><strong id="nApp">11</strong><span>Aplikasi dibuat</span></div>
+    <div class="stat"><strong id="nLive">4</strong><span>Sudah live dipakai</span></div>
     <div class="stat"><strong>24/7</strong><span>Monitoring real-time</span></div>
     <div class="stat"><strong>0</strong><span>Kertas checklist</span></div>
   </div>
@@ -186,7 +193,20 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     </label>
     <div class="chips" id="chips"></div>
   </div>
-  <div class="cards" id="cards"></div>
+  <!-- Daftar awal untuk Google; otomatis diganti oleh data APPS di bawah -->
+  <div class="cards" id="cards">
+    <article class="card" style="--c:#22d3ee"><div class="cb"><span class="cat">Komunitas</span><h3>Aplikasi Warga RT</h3><p>Aplikasi warga perumahan: iuran, kas RT, pengumuman, dan data warga dalam satu aplikasi HP.</p></div></article>
+    <article class="card" style="--c:#fb923c"><div class="cb"><span class="cat">Komunitas</span><h3>Quick Count RT</h3><p>Hitung cepat suara pemilihan ketua RT secara real-time — hasil langsung tampil di layar.</p></div></article>
+    <article class="card" style="--c:#fbbf24"><div class="cb"><span class="cat">Komunitas</span><h3>Kas Gang / Lingkungan</h3><p>Pencatatan kas lingkungan: pemasukan, pengeluaran, rekap iuran per rumah, unduh Excel.</p></div></article>
+    <article class="card" style="--c:#34d399"><div class="cb"><span class="cat">Komunitas</span><h3>Keuangan DKM Masjid</h3><p>Keuangan masjid: pengajuan anggaran per bidang, keropak Jumat, dan iuran jamaah.</p></div></article>
+    <article class="card" style="--c:#a78bfa"><div class="cb"><span class="cat">Komunitas</span><h3>Koperasi Karyawan</h3><p>Aplikasi koperasi karyawan: kartu anggota QR, pinjaman, potong gaji, dan toko sembako.</p></div></article>
+    <article class="card" style="--c:#f472b6"><div class="cb"><span class="cat">Komunitas</span><h3>Aplikasi Serikat Pekerja (PUK)</h3><p>Aplikasi untuk pengurus dan anggota serikat pekerja (PUK), bisa dipasang langsung di HP.</p></div></article>
+    <article class="card" style="--c:#22d3ee"><div class="cb"><span class="cat">UMKM</span><h3>Pembukuan Usaha</h3><p>Aplikasi akuntansi usaha: jurnal, invoice, stok, dan saldo beberapa rekening.</p></div></article>
+    <article class="card" style="--c:#34d399"><div class="cb"><span class="cat">UMKM</span><h3>Kasir UMKM + QRIS</h3><p>Aplikasi kasir untuk warung, kedai kopi, dan kantin — stok otomatis berkurang, laporan harian langsung jadi.</p></div></article>
+    <article class="card" style="--c:#fbbf24"><div class="cb"><span class="cat">UMKM</span><h3>Absensi QR + GPS</h3><p>Absensi karyawan pakai scan QR dan lokasi GPS — cocok untuk UMKM dan proyek lapangan.</p></div></article>
+    <article class="card" style="--c:#a78bfa"><div class="cb"><span class="cat">Komunitas</span><h3>Arisan Digital</h3><p>Kelola arisan: setoran tiap anggota, kocokan online, dan siapa yang sudah dapat.</p></div></article>
+    <article class="card" style="--c:#fb923c"><div class="cb"><span class="cat">Komunitas</span><h3>Tagihan Kos / Kontrakan</h3><p>Catat penghuni, tagihan bulanan, dan bukti bayar kos atau kontrakan.</p></div></article>
+  </div>
   <div class="empty" id="empty">Tidak ada aplikasi yang cocok. Coba kata lain, bro.</div>
 </div></section>
 
@@ -244,11 +264,19 @@ const APPS = [
  {n:"Keuangan DKM Masjid",cat:"Komunitas",s:"live",ui:"kpi",c:"#34d399",
   d:"Keuangan masjid: pengajuan anggaran per bidang, keropak Jumat, dan iuran jamaah.",
   f:["Pengajuan & approval anggaran","Catat keropak Jumat","Laporan kas transparan","Akses per bidang"],
-  b:"Laporan keuangan masjid rapi dan bisa diumumkan tiap Jumat.",t:["Supabase","PWA"],link:"https://dkm-turayah.vercel.app/"},
+  b:"Laporan keuangan masjid rapi dan bisa diumumkan tiap Jumat.",t:["Supabase","PWA"],link:"https://dkm-turayah-demo.vercel.app/"},
  {n:"Koperasi Karyawan",cat:"Komunitas",s:"dev",ui:"phone",c:"#a78bfa",
-  d:"Aplikasi koperasi karyawan: anggota, simpanan, belanja kantin, dan laporan.",
-  f:["Data anggota","Simpanan pokok / wajib","Transaksi kantin","Laporan SHU"],
-  b:"Koperasi dikelola profesional sejak hari pertama.",t:["PWA","Koperasi"],link:""},
+  d:"Aplikasi koperasi karyawan: kartu anggota QR, pinjaman, potong gaji, dan toko sembako.",
+  f:["Kartu anggota QR","Pengajuan pinjaman & persetujuan pengurus","Potong gaji lewat payroll","Kasir toko sembako & barang konsinyasi","Aspirasi karyawan"],
+  b:"Pinjaman, toko, dan potong gaji tercatat di satu tempat.",t:["Supabase","PWA","Koperasi"],link:"demo.html#koperasi"},
+ {n:"Aplikasi Serikat Pekerja (PUK)",cat:"Komunitas",s:"dev",ui:"list",c:"#f472b6",
+  d:"Aplikasi untuk pengurus dan anggota serikat pekerja (PUK), bisa dipasang langsung di HP.",
+  f:["Login khusus pengurus & anggota","Bisa dipasang di HP tanpa Play Store","Data tersimpan online"],
+  b:"Pengurus dan anggota terhubung lewat satu aplikasi.",t:["Supabase","PWA","Serikat"],link:"demo.html#puk"},
+ {n:"Pembukuan Usaha",cat:"UMKM",s:"dev",ui:"kpi",c:"#22d3ee",
+  d:"Aplikasi akuntansi usaha: jurnal, invoice, stok, dan saldo beberapa rekening.",
+  f:["Jurnal double-entry","Buat invoice","Stok & hitungan HPP","Banyak rekening kas / bank"],
+  b:"Keuangan usaha rapi dan terpisah dari uang pribadi.",t:["Supabase","Akuntansi"],link:"demo.html#pembukuan"},
  {n:"Kasir UMKM + QRIS",cat:"UMKM",s:"soon",ui:"kpi",c:"#34d399",
   d:"Aplikasi kasir untuk warung, kedai kopi, dan kantin — stok otomatis berkurang, laporan harian langsung jadi.",
   f:["Transaksi cepat dari HP / tablet","Pembayaran tunai & QRIS","Stok berkurang otomatis","Laporan omzet harian / bulanan"],
@@ -302,7 +330,7 @@ const waLink=t=>`https://wa.me/${KONTAK.wa}?text=${encodeURIComponent(t)}`;
 $("#cards").onclick=e=>{
   const c=e.target.closest(".card");if(!c)return;const a=APPS[c.dataset.i];
   $("#modal").style.setProperty("--c",a.c);
-  $("#modal").innerHTML=`<button class="x" id="x">×</button>${prev(a)}<div class="mb"><span class="cat" style="color:${a.c}">${a.cat} · ${a.s==="live"?"Sudah dipakai":a.s==="soon"?"Segera hadir — bisa pesan duluan":"Sedang dikembangkan"}</span><h3>${a.n}</h3><p>${a.d}</p><ul class="feat">${a.f.map(x=>`<li>${x}</li>`).join("")}</ul><div class="benef"><b>Manfaat:</b> ${a.b}</div><div class="tags">${a.t.map(t=>`<span>${t}</span>`).join("")}</div><div class="mrow">${a.link?`<a class="btn btn-g" href="${a.link}" target="_blank" rel="noopener">Buka Demo ↗</a>`:""}<a class="btn btn-p" href="${waLink(`Halo ${KONTAK.nama}, ${a.s==="soon"?`saya mau pesan duluan aplikasi "${a.n}".`:`saya tertarik dengan aplikasi "${a.n}". Bisa minta info / demo?`}`)}" target="_blank" rel="noopener">💬 ${a.s==="soon"?"Pesan duluan":"Saya tertarik"}</a><button class="btn btn-g" id="cp">Salin info</button></div></div>`;
+  $("#modal").innerHTML=`<button class="x" id="x">×</button>${prev(a)}<div class="mb"><span class="cat" style="color:${a.c}">${a.cat} · ${a.s==="live"?"Sudah dipakai":a.s==="soon"?"Segera hadir — bisa pesan duluan":"Sedang dikembangkan"}</span><h3>${a.n}</h3><p>${a.d}</p><ul class="feat">${a.f.map(x=>`<li>${x}</li>`).join("")}</ul><div class="benef"><b>Manfaat:</b> ${a.b}</div><div class="tags">${a.t.map(t=>`<span>${t}</span>`).join("")}</div><div class="mrow">${a.link?`<a class="btn btn-g" href="${a.link}" target="_blank" rel="noopener">${a.link.startsWith("demo.html")?"Lihat Contoh":"Buka Demo"} ↗</a>`:""}<a class="btn btn-p" href="${waLink(`Halo ${KONTAK.nama}, ${a.s==="soon"?`saya mau pesan duluan aplikasi "${a.n}".`:`saya tertarik dengan aplikasi "${a.n}". Bisa minta info / demo?`}`)}" target="_blank" rel="noopener">💬 ${a.s==="soon"?"Pesan duluan":"Saya tertarik"}</a><button class="btn btn-g" id="cp">Salin info</button></div></div>`;
   $("#ov").classList.add("on");
   $("#x").onclick=close;
   $("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(`${a.n}\n${a.d}\n\nFitur:\n- ${a.f.join("\n- ")}\n\nManfaat: ${a.b}`);toast("Info aplikasi disalin")}catch{toast("Gagal menyalin")}};
